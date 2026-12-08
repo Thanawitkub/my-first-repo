@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>นายธนวิชญ์ สร้อยกล่อม | แฟ้มสะสมผลงาน &amp; ประวัติส่วนตัว</title>
+  <meta name="description" content="เว็บไซต์แนะนำตัวและแฟ้มสะสมผลงานของ นายธนวิชญ์ สร้อยกล่อม ในธีม Doctor Doom / Latverian Monarch & Arcane-Tech Aesthetic" />
+
+  <!-- =========================================================================
+       นำเข้า Google Fonts:
+       - IBM Plex Sans Thai (เนื้อหาภาษาไทย อ่านง่าย ทันสมัย)
+       - Chakra Petch (หัวข้อภาษาไทยแนว Sci-Fi / Tech ทรงพลัง)
+       - Cinzel (ตัวอักษรตกแต่งภาษาอังกฤษสไตล์จักรพรรดิ)
+       - Orbitron (ตัวเลขและรหัสข้อมูลสไตล์อนาคต)
+  ========================================================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Cinzel:wght@600;700;800&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- =========================================================================
+       นำเข้า Tailwind CSS ผ่าน CDN และตั้งค่าสี/ฟอนต์ประจำธีม
+  ========================================================================== -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            void: '#050706',
+            obsidian: '#0A0F0D',
+            doom: {
+              neon: '#00FF66',
+              emerald: '#10B981',
+              deep: '#064E3B',
+            },
+            titanium: '#94A3B8',
+            latveriaGold: '#D4AF37',
+          },
+          fontFamily: {
+            sans: ['"IBM Plex Sans Thai"', 'sans-serif'],
+            display: ['"Chakra Petch"', '"IBM Plex Sans Thai"', 'sans-serif'],
+            monarch: ['"Cinzel"', 'serif'],
+            tech: ['"Orbitron"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- =========================================================================
+       Custom CSS สำหรับเอฟเฟกต์แสงออร่า พื้นผิวโลหะ วงแหวนเวทมนตร์ และแอนิเมชัน
+  ========================================================================== -->
+  <style>
+    :root {
+      --bg-void: #050706;
+      --bg-obsidian: #0A0F0D;
+      --neon-green: #00FF66;
+      --emerald: #10B981;
+      --deep-emerald: #064E3B;
+      --titanium: #94A3B8;
+      --gold: #D4AF37;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-void);
+      color: #E2E8F0;
+      font-family: 'IBM Plex Sans Thai', sans-serif;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background: rgba(0, 255, 102, 0.28);
+      color: #ffffff;
+    }
+
+    /* แถบเลื่อนหน้าจอ (Custom Scrollbar) */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #050706;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #064E3B, #10B981);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #00FF66;
+    }
+
+    /* พื้นหลังตารางพลังงาน (Arcane Cyber Grid) */
+    .arcane-grid {
+      background-image:
+        linear-gradient(to right, rgba(16, 185, 129, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(16, 185, 129, 0.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.95) 20%, rgba(0, 0, 0, 0.2) 75%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.95) 20%, rgba(0, 0, 0, 0.2) 75%, transparent 100%);
+    }
+
+    /* เอฟเฟกต์แสงออร่าสีเขียว (Ambient Emerald Glow) */
+    .ambient-orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(110px);
+      pointer-events: none;
+      z-index: 0;
+      animation: pulseOrb 9s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseOrb {
+      0% {
+        transform: scale(0.95) translate(0px, 0px);
+        opacity: 0.22;
+      }
+      100% {
+        transform: scale(1.12) translate(16px, -18px);
+        opacity: 0.36;
+      }
+    }
+
+    /* ตัวอักษรไล่เฉดสีเงินไทเทเนียม - เขียวคอสมิกเรืองแสง */
+    .doom-gradient-text {
+      background: linear-gradient(125deg, #F8FAFC 0%, #94A3B8 32%, #00FF66 68%, #D4AF37 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmerText 6s linear infinite;
+      filter: drop-shadow(0 0 18px rgba(0, 255, 102, 0.22));
+    }
+
+    @keyframes shimmerText {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* ตัวอักษรไล่เฉดโลหะเงิน-ทองสำหรับหัวข้อรอง */
+    .metallic-title {
+      background: linear-gradient(180deg, #F1F5F9 0%, #94A3B8 55%, #D4AF37 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* การ์ดเกราะโลหะ (Armored Arcane Card) พร้อมแสงวิ่งผ่านขอบเวลาชี้เมาส์ */
+    .doom-card {
+      position: relative;
+      background: linear-gradient(145deg, rgba(16, 24, 20, 0.88), rgba(6, 10, 8, 0.95));
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow:
+        0 10px 40px -10px rgba(0, 0, 0, 0.85),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+      overflow: hidden;
+    }
+
+    .doom-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 20%, rgba(0, 255, 102, 0.14) 48%, rgba(212, 175, 55, 0.12) 52%, transparent 80%);
+      transform: translateX(-130%) skewX(-18deg);
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .doom-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0, 255, 102, 0.55);
+      box-shadow:
+        0 20px 50px -12px rgba(0, 255, 102, 0.2),
+        0 0 24px rgba(16, 185, 129, 0.16),
+        inset 0 1px 0 rgba(0, 255, 102, 0.25);
+    }
+
+    .doom-card:hover::before {
+      transform: translateX(130%) skewX(-18deg);
+    }
+
+    /* มุมกรอบโลหะสไตล์แผงควบคุม Latveria */
+    .corner-brackets {
+      position: relative;
+    }
+    .corner-brackets::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(to right, #D4AF37 2px, transparent 2px) 0 0,
+        linear-gradient(to bottom, #D4AF37 2px, transparent 2px) 0 0,
+        linear-gradient(to left, #00FF66 2px, transparent 2px) 100% 0,
+        linear-gradient(to bottom, #00FF66 2px, transparent 2px) 100% 0,
+        linear-gradient(to right, #00FF66 2px, transparent 2px) 0 100%,
+        linear-gradient(to top, #00FF66 2px, transparent 2px) 0 100%,
+        linear-gradient(to left, #D4AF37 2px, transparent 2px) 100% 100%,
+        linear-gradient(to top, #D4AF37 2px, transparent 2px) 100% 100%;
+      background-repeat: no-repeat;
+      background-size: 14px 14px;
+      opacity: 0.75;
+    }
+
+    /* ปุ่มหลักและปุ่มรอง พร้อมเอฟเฟกต์แสงวิ่งผ่าน */
+    .btn-doom-primary {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #064E3B 0%, #10B981 55%, #00FF66 100%);
+      color: #04120B;
+      font-weight: 700;
+      border: 1px solid rgba(0, 255, 102, 0.8);
+      box-shadow: 0 0 22px rgba(0, 255, 102, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      transition: all 0.3s ease;
+    }
+    .btn-doom-primary::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+      transform: skewX(-24deg);
+      transition: left 0.6s ease;
+    }
+    .btn-doom-primary:hover {
+      box-shadow: 0 0 34px rgba(0, 255, 102, 0.65), 0 0 10px rgba(212, 175, 55, 0.35);
+      transform: translateY(-2px);
+    }
+    .btn-doom-primary:hover::after {
+      left: 140%;
+    }
+
+    .btn-doom-secondary {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(145deg, rgba(15, 23, 20, 0.9), rgba(5, 7, 6, 0.95));
+      color: #E2E8F0;
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      transition: all 0.3s ease;
+    }
+    .btn-doom-secondary::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(0, 255, 102, 0.25), transparent);
+      transform: skewX(-24deg);
+      transition: left 0.6s ease;
+    }
+    .btn-doom-secondary:hover {
+      border-color: #00FF66;
+      color: #00FF66;
+      box-shadow: 0 0 24px rgba(0, 255, 102, 0.25);
+      transform: translateY(-2px);
+    }
+    .btn-doom-secondary:hover::after {
+      left: 140%;
+    }
+
+    /* วงแหวนพลังงานหมุนรอบรูปโปรไฟล์ */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    .ring-spin-slow {
+      animation: spinSlow 26s linear infinite;
+    }
+    .ring-spin-reverse {
+      animation: spinReverse 18s linear infinite;
+    }
+
+    /* แถบพลังงานทักษะ (Energy Progress Bar) */
+    .energy-bar-track {
+      background: rgba(6, 78, 59, 0.25);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      overflow: hidden;
+      position: relative;
+    }
+    .energy-bar-fill {
+      background: linear-gradient(90deg, #064E3B 0%, #10B981 55%, #00FF66 100%);
+      box-shadow: 0 0 14px rgba(0, 255, 102, 0.65);
+      position: relative;
+      transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .energy-bar-fill::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      animation: energyPulse 2.4s ease-in-out infinite;
+    }
+    @keyframes energyPulse {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+
+    /* แอนิเมชันเปิดเผยเนื้อหาเมื่อเลื่อนหน้าจอ (Scroll Reveal) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease-out, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* กรอบรูปทรงแปดเหลี่ยมแบบหน้ากากเหล็ก */
+    .octagon-clip {
+      clip-path: polygon(18% 0%, 82% 0%, 100% 18%, 100% 82%, 82% 100%, 18% 100%, 0% 82%, 0% 18%);
+    }
+  </style>
+</head>
+
+<body class="bg-void text-slate-200 antialiased relative">
+
+  <!-- =========================================================================
+       ชั้นพื้นหลังเอฟเฟกต์: Canvas อนุภาคพลังงาน + ตารางไซเบอร์เวทมนตร์ + แสงออร่า
+  ========================================================================== -->
+  <canvas id="arcane-particles" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+  <div class="fixed inset-0 arcane-grid pointer-events-none z-0"></div>
+
+  <!-- แสงออร่าสีเขียวคอสมิกด้านหลัง -->
+  <div class="ambient-orb w-[420px] h-[420px] bg-doom-emerald/25 -top-24 -left-24"></div>
+  <div class="ambient-orb w-[500px] h-[500px] bg-doom-neon/15 top-1/3 -right-32" style="animation-delay: -3s;"></div>
+  <div class="ambient-orb w-[380px] h-[380px] bg-doom-deep/40 bottom-0 left-1/4" style="animation-delay: -6s;"></div>
+
+  <!-- =========================================================================
+       ส่วนที่ 1: แถบเมนูนำทาง (Navbar - Glassmorphism + Glowing Emerald Border)
+  ========================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-void/75 backdrop-blur-xl border-b border-doom-neon/35 shadow-[0_4px_25px_rgba(0,255,102,0.08)]">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[4.5rem] py-3 flex items-center justify-between">
+      <!-- โลโก้ตัวอักษรย่อแบบโลหะ + ชื่อเจ้าของเว็บไซต์ -->
+      <a href="#hero" class="flex items-center gap-3 group">
+        <div class="relative w-11 h-11 flex items-center justify-center octagon-clip bg-gradient-to-br from-slate-700 via-obsidian to-doom-deep border border-latveriaGold/60 shadow-[0_0_15px_rgba(0,255,102,0.28)] group-hover:shadow-[0_0_22px_rgba(0,255,102,0.6)] transition-all">
+          <span class="font-monarch font-extrabold text-sm tracking-widest bg-gradient-to-b from-slate-100 via-titanium to-latveriaGold bg-clip-text text-transparent">TS</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display font-bold text-base sm:text-lg tracking-wide text-slate-100 group-hover:text-doom-neon transition-colors">
+            นายธนวิชญ์ สร้อยกล่อม
+          </span>
+          <span class="font-tech text-[10px] tracking-[0.22em] text-doom-emerald uppercase">
+            ARCANE-TECH SOVEREIGN
+          </span>
+        </div>
+      </a>
+
+      <!-- เมนูสำหรับหน้าจอคอมพิวเตอร์ -->
+      <ul class="hidden md:flex items-center gap-7 font-display text-sm font-medium">
+        <li>
+          <a href="#hero" class="text-slate-300 hover:text-doom-neon transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-doom-neon hover:after:w-full after:transition-all">
+            หน้าแรก
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="text-slate-300 hover:text-doom-neon transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-doom-neon hover:after:w-full after:transition-all">
+            เกี่ยวกับฉัน
+          </a>
+        </li>
+        <li>
+          <a href="#skills" class="text-slate-300 hover:text-doom-neon transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-doom-neon hover:after:w-full after:transition-all">
+            ทักษะและความสามารถ
+          </a>
+        </li>
+        <li>
+          <a href="#projects" class="text-slate-300 hover:text-doom-neon transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-doom-neon hover:after:w-full after:transition-all">
+            ผลงานเด่น
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="px-4 py-2 rounded-md border border-doom-neon/50 bg-doom-deep/40 text-doom-neon hover:bg-doom-neon hover:text-void font-semibold transition-all shadow-[0_0_12px_rgba(0,255,102,0.2)]">
+            ติดต่อ
+          </a>
+        </li>
+      </ul>
+
+      <!-- ปุ่มเปิดเมนูบนมือถือ -->
+      <button id="mobile-menu-btn" aria-label="เปิดเมนูนำทาง" class="md:hidden p-2 rounded-md border border-titanium/30 text-slate-200 hover:border-doom-neon hover:text-doom-neon transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- เมนูเลื่อนลงสำหรับมือถือ -->
+    <div id="mobile-menu" class="hidden md:hidden bg-obsidian/95 backdrop-blur-xl border-b border-doom-neon/30 px-6 py-4 space-y-3 font-display">
+      <a href="#hero" class="mobile-nav-link block py-2 text-slate-200 hover:text-doom-neon border-b border-slate-800">หน้าแรก</a>
+      <a href="#about" class="mobile-nav-link block py-2 text-slate-200 hover:text-doom-neon border-b border-slate-800">เกี่ยวกับฉัน</a>
+      <a href="#skills" class="mobile-nav-link block py-2 text-slate-200 hover:text-doom-neon border-b border-slate-800">ทักษะและความสามารถ</a>
+      <a href="#projects" class="mobile-nav-link block py-2 text-slate-200 hover:text-doom-neon border-b border-slate-800">ผลงานเด่น</a>
+      <a href="#contact" class="mobile-nav-link block py-2 text-doom-neon font-semibold">ช่องทางติดต่อ</a>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- =========================================================================
+         ส่วนที่ 2: ส่วนเปิดหน้าเว็บ (Hero Section)
+         แก้ไขข้อมูลแนะนำตัว คำโปรย และรูปโปรไฟล์ได้ที่ส่วนนี้
+    ========================================================================== -->
+    <section id="hero" class="min-h-screen flex items-center pt-28 pb-20 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+
+        <!-- คอลัมน์ซ้าย: ข้อความแนะนำตัวและปุ่ม Call-to-Action -->
+        <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+          <!-- ป้ายสถานะตกแต่งสไตล์ Latveria -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-obsidian/90 border border-doom-neon/40 shadow-[0_0_20px_rgba(0,255,102,0.15)]">
+            <span class="w-2.5 h-2.5 rounded-full bg-doom-neon animate-ping"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-doom-neon -ml-5"></span>
+            <span class="font-tech text-xs tracking-[0.18em] text-doom-neon uppercase">
+              PROTOCOL // DOOMSDAY PORTFOLIO
+            </span>
+          </div>
+
+          <!-- พาดหัวหลักแสดงชื่อ-นามสกุล -->
+          <div class="space-y-3">
+            <p class="font-display text-sm sm:text-base tracking-[0.25em] text-latveriaGold uppercase font-semibold">
+              วิศวกรรมดิจิทัล • วิสัยทัศน์แห่งความเป็นเลิศ
+            </p>
+            <h1 class="font-display font-bold text-4xl sm:text-5xl xl:text-6xl leading-tight tracking-tight">
+              <span class="doom-gradient-text">นายธนวิชญ์ สร้อยกล่อม</span>
+            </h1>
+            <h2 class="font-display text-xl sm:text-2xl text-titanium font-medium">
+              ผู้พัฒนาซอฟต์แวร์ &amp; นักออกแบบระบบดิจิทัลยุคใหม่
+              <!-- [แก้ไขได้] เปลี่ยนตำแหน่งหรือบทบาทหลักของคุณที่นี่ -->
+            </h2>
+          </div>
+
+          <!-- คำโปรยแนะนำตัวสั้นๆ สไตล์ผู้นำ/ผู้เชี่ยวชาญ -->
+          <p class="text-slate-300/90 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            ผสานความแม่นยำของเทคโนโลยีระดับสูงเข้ากับศาสตร์แห่งการออกแบบที่เหนือชั้น
+            มุ่งมั่นสร้างสรรค์นวัตกรรมดิจิทัลที่ทรงพลัง เสถียร และสง่างาม
+            เพื่อพลิกโฉมทุกแนวคิดให้กลายเป็นระบบที่ใช้งานได้จริงอย่างไร้ที่ติ
+            <!-- [แก้ไขได้] ปรับเปลี่ยนคำโปรยแนะนำตัวให้ตรงกับตัวตนของคุณ -->
+          </p>
+
+          <!-- ปุ่ม Call-to-Action 2 ปุ่ม -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#projects" class="btn-doom-primary w-full sm:w-auto px-8 py-3.5 rounded-md font-display text-base tracking-wide inline-flex items-center justify-center gap-2.5">
+              <span>ดูผลงานทั้งหมด</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn-doom-secondary w-full sm:w-auto px-8 py-3.5 rounded-md font-display text-base tracking-wide inline-flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5 text-doom-neon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <span>ช่องทางติดต่อ</span>
+            </a>
+          </div>
+
+          <!-- แถบตัวชี้วัดสั้นๆ (Quick Metrics) -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/80 max-w-xl mx-auto lg:mx-0">
+            <div>
+              <div class="font-tech text-2xl sm:text-3xl font-bold text-doom-neon">03+</div>
+              <div class="text-xs sm:text-sm text-titanium">ปีแห่งประสบการณ์</div>
+            </div>
+            <div>
+              <div class="font-tech text-2xl sm:text-3xl font-bold text-slate-100">15+</div>
+              <div class="text-xs sm:text-sm text-titanium">โปรเจกต์ที่ส่งมอบ</div>
+            </div>
+            <div>
+              <div class="font-tech text-2xl sm:text-3xl font-bold text-latveriaGold">100%</div>
+              <div class="text-xs sm:text-sm text-titanium">ความมุ่งมั่นในคุณภาพ</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- คอลัมน์ขวา: กรอบรูปโปรไฟล์ทรงเรขาคณิตพร้อมวงแหวนพลังงานสีเขียว -->
+        <div class="lg:col-span-5 flex justify-center items-center">
+          <div class="relative w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96 flex items-center justify-center">
+            <!-- แสงออร่าหลังรูปโปรไฟล์ -->
+            <div class="absolute inset-4 rounded-full bg-doom-neon/20 blur-3xl animate-pulse"></div>
+
+            <!-- วงแหวนพลังงานวงนอก (SVG Rotating Rune/Tech Ring) -->
+            <svg class="absolute inset-0 w-full h-full ring-spin-slow text-doom-neon/50" viewBox="0 0 400 400" fill="none">
+              <circle cx="200" cy="200" r="190" stroke="currentColor" stroke-width="1.5" stroke-dasharray="14 10 4 10" />
+              <circle cx="200" cy="200" r="176" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="60 25" />
+              <polygon points="200,8 206,20 194,20" fill="#00FF66" />
+              <polygon points="200,392 206,380 194,380" fill="#00FF66" />
+              <polygon points="8,200 20,194 20,206" fill="#D4AF37" />
+              <polygon points="392,200 380,194 380,206" fill="#D4AF37" />
+            </svg>
+
+            <!-- วงแหวนพลังงานวงในหมุนทวนเข็มนาฬิกา -->
+            <svg class="absolute inset-6 w-[calc(100%-3rem)] h-[calc(100%-3rem)] ring-spin-reverse text-titanium/40" viewBox="0 0 320 320" fill="none">
+              <circle cx="160" cy="160" r="148" stroke="currentColor" stroke-width="1.5" stroke-dasharray="28 14" />
+              <circle cx="160" cy="160" r="138" stroke="#10B981" stroke-width="1" stroke-opacity="0.6" stroke-dasharray="4 8" />
+            </svg>
+
+            <!-- กรอบทรงแปดเหลี่ยมโลหะสำหรับใส่รูปโปรไฟล์ -->
+            <div class="relative w-56 h-56 sm:w-64 sm:h-64 p-[3px] octagon-clip bg-gradient-to-br from-latveriaGold via-titanium to-doom-neon shadow-[0_0_35px_rgba(0,255,102,0.35)]">
+              <div class="w-full h-full octagon-clip bg-obsidian flex items-center justify-center relative overflow-hidden group">
+
+                <!-- ===========================================================
+                     [คำแนะนำการเปลี่ยนรูปโปรไฟล์]
+                     1. นำรูปของคุณมาวางไว้ในโฟลเดอร์เดียวกับ index.html (เช่น profile.jpg)
+                     2. นำคอมเมนต์ <!-- ... --> ออกจากแท็ก <img> ด้านล่างนี้ และลบ/ซ่อนบล็อก Placeholder
+                ============================================================ -->
+                <!--
+                <img
+                  src="profile.jpg"
+                  alt="นายธนวิชญ์ สร้อยกล่อม"
+                  class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                />
+                -->
+
+                <!-- Placeholder รูปโปรไฟล์สไตล์หน้ากากเหล็กและอักษรย่อ TS (ลบออกเมื่อใส่รูปจริง) -->
+                <div class="w-full h-full flex flex-col items-center justify-center bg-[radial-gradient(circle_at_center,_#064E3B_0%,_#0A0F0D_65%,_#050706_100%)] p-6 text-center">
+                  <svg class="w-24 h-24 text-titanium/80 drop-shadow-[0_0_12px_rgba(0,255,102,0.4)] mb-2" viewBox="0 0 100 100" fill="none">
+                    <!-- เกราะศีรษะ / สัญลักษณ์ตัวแทน -->
+                    <path d="M50 8L82 24V56C82 75 68 88 50 94C32 88 18 75 18 56V24L50 8Z" stroke="url(#doomMaskGrad)" stroke-width="2.5" fill="rgba(10,15,13,0.85)" />
+                    <path d="M30 42H44L40 49H32L30 42Z" fill="#00FF66" />
+                    <path d="M70 42H56L60 49H68L70 42Z" fill="#00FF66" />
+                    <path d="M50 22V80M36 66L50 74L64 66" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round" />
+                    <defs>
+                      <linearGradient id="doomMaskGrad" x1="18" y1="8" x2="82" y2="94" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#D4AF37" />
+                        <stop offset="0.5" stop-color="#94A3B8" />
+                        <stop offset="1" stop-color="#00FF66" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                  <span class="font-monarch text-xs tracking-[0.28em] text-latveriaGold font-bold">THANAWIT S.</span>
+                  <span class="text-[11px] text-slate-400 mt-1">พื้นที่สำหรับรูปโปรไฟล์</span>
+                </div>
+
+                <!-- เส้นสแกนพลังงานบางๆ ทับด้านบน -->
+                <div class="absolute inset-0 bg-[linear-gradient(transparent_50%,rgba(0,255,102,0.04)_50%)] bg-[length:100%_4px] pointer-events-none"></div>
+              </div>
+            </div>
+
+            <!-- ป้ายข้อมูลด้านล่างกรอบรูป -->
+            <div class="absolute -bottom-3 px-4 py-1.5 rounded bg-obsidian/95 border border-latveriaGold/50 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+              <span class="font-tech text-[11px] tracking-[0.2em] text-slate-200 uppercase">ID: LATVERIA-01</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ส่วนที่ 3: เกี่ยวกับฉัน (About Me - Arcane-Tech Control Panel)
+         แก้ไขประวัติ จุดเด่น และเป้าหมายได้ที่ส่วนนี้
+    ========================================================================== -->
+    <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+      <div class="max-w-6xl mx-auto">
+        <!-- หัวข้อส่วน -->
+        <div class="text-center mb-14 reveal">
+          <span class="font-tech text-xs tracking-[0.3em] text-doom-neon uppercase">01 // SOVEREIGN ARCHIVE</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2 metallic-title">เกี่ยวกับฉัน</h2>
+          <div class="w-24 h-1 mx-auto mt-4 bg-gradient-to-r from-transparent via-doom-neon to-transparent"></div>
+        </div>
+
+        <!-- การ์ดแผงควบคุมเทคโนโลยีผสมเวทมนตร์ -->
+        <div class="doom-card corner-brackets rounded-xl p-6 sm:p-10 lg:p-12 reveal">
+          <!-- แถบสถานะด้านบนแผงควบคุม -->
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-800/90">
+            <div class="flex items-center gap-3">
+              <span class="w-3 h-3 rounded-full bg-doom-neon shadow-[0_0_10px_#00FF66]"></span>
+              <span class="font-tech text-xs sm:text-sm tracking-widest text-titanium uppercase">
+                ARCANE-TECH DOSSIER // นายธนวิชญ์ สร้อยกล่อม
+              </span>
+            </div>
+            <span class="font-tech text-xs px-3 py-1 rounded bg-doom-deep/40 border border-doom-neon/40 text-doom-neon">
+              STATUS: ACTIVE &amp; AVAILABLE
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <!-- เนื้อหาเล่าประวัติและความสนใจ -->
+            <div class="lg:col-span-7 space-y-5 text-slate-300 leading-relaxed text-base sm:text-lg">
+              <h3 class="font-display text-2xl font-bold text-slate-100">
+                สวัสดีครับ ผม <span class="text-doom-neon">นายธนวิชญ์ สร้อยกล่อม</span>
+              </h3>
+              <p>
+                ผมเป็นนักพัฒนาและผู้หลงใหลในศาสตร์แห่งเทคโนโลยีดิจิทัล ที่เชื่อว่าโค้ดและดีไซน์ที่ดีเปรียบเสมือน
+                "อาคมแห่งยุคใหม่" ซึ่งต้องมีความแม่นยำเชิงตรรกะ ควบคู่ไปกับความงดงามที่สัมผัสได้จริง
+                ผมให้ความสำคัญกับการวางสถาปัตยกรรมระบบที่แข็งแกร่ง การออกแบบประสบการณ์ผู้ใช้ (UX/UI) ที่ลื่นไหล
+                และการใส่ใจในทุกรายละเอียดเล็กๆ เพื่อสร้างผลลัพธ์ระดับมาสเตอร์พีซ
+              </p>
+              <p>
+                เป้าหมายของผมคือการพัฒนาตัวเองอย่างไม่หยุดยั้ง เรียนรู้เทคโนโลยีใหม่ๆ ทั้งด้านเว็บแอปพลิเคชัน
+                ระบบอัตโนมัติ และปัญญาประดิษฐ์ เพื่อนำไปประยุกต์ใช้ในการแก้ปัญหาที่ซับซ้อน
+                และสร้างคุณค่าที่ยั่งยืนให้แก่องค์กรและผู้ใช้งานทุกคน
+              </p>
+              <!-- [แก้ไขได้] ปรับเนื้อหาประวัติการศึกษา ความสนใจ หรือประสบการณ์ทำงานของคุณที่นี่ -->
+
+              <!-- จุดเด่นหลัก 3 ข้อ -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                <div class="p-4 rounded-lg bg-void/70 border border-slate-800 hover:border-doom-neon/50 transition-colors">
+                  <div class="text-doom-neon font-display font-bold text-base mb-1">วิสัยทัศน์เชิงระบบ</div>
+                  <p class="text-xs text-slate-400">มองภาพรวมอย่างเป็นระบบ วางแผนโครงสร้างแม่นยำ</p>
+                </div>
+                <div class="p-4 rounded-lg bg-void/70 border border-slate-800 hover:border-doom-neon/50 transition-colors">
+                  <div class="text-latveriaGold font-display font-bold text-base mb-1">ดีไซน์ระดับพรีเมียม</div>
+                  <p class="text-xs text-slate-400">ใส่ใจความสวยงาม ทันสมัย และใช้งานง่ายในทุกหน้าจอ</p>
+                </div>
+                <div class="p-4 rounded-lg bg-void/70 border border-slate-800 hover:border-doom-neon/50 transition-colors">
+                  <div class="text-doom-emerald font-display font-bold text-base mb-1">แก้ปัญหาเฉียบคม</div>
+                  <p class="text-xs text-slate-400">วิเคราะห์จุดบกพร่องรวดเร็วและปรับปรุงประสิทธิภาพเสมอ</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- ข้อมูลจำเพาะส่วนตัว (Personal Telemetry Panel) -->
+            <div class="lg:col-span-5 bg-void/80 border border-titanium/20 rounded-lg p-6 space-y-4">
+              <div class="font-tech text-xs tracking-[0.2em] text-latveriaGold uppercase pb-2 border-b border-slate-800">
+                CORE SPECIFICATIONS
+              </div>
+
+              <div class="space-y-3 text-sm">
+                <div class="flex justify-between items-center py-2 border-b border-slate-800/70">
+                  <span class="text-titanium">ชื่อ-นามสกุล</span>
+                  <span class="text-slate-100 font-semibold">นายธนวิชญ์ สร้อยกล่อม</span>
+                </div>
+                <div class="flex justify-between items-center py-2 border-b border-slate-800/70">
+                  <span class="text-titanium">ความเชี่ยวชาญหลัก</span>
+                  <span class="text-doom-neon font-medium">Web &amp; System Design</span>
+                </div>
+                <div class="flex justify-between items-center py-2 border-b border-slate-800/70">
+                  <span class="text-titanium">ที่ตั้ง</span>
+                  <span class="text-slate-100">ประเทศไทย (Thailand)</span>
+                </div>
+                <div class="flex justify-between items-center py-2 border-b border-slate-800/70">
+                  <span class="text-titanium">ภาษา</span>
+                  <span class="text-slate-100">ไทย / อังกฤษ</span>
+                </div>
+                <div class="flex justify-between items-center py-2">
+                  <span class="text-titanium">สถานะการทำงาน</span>
+                  <span class="text-doom-neon font-semibold">พร้อมรับโอกาสใหม่</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ส่วนที่ 4: ทักษะและความสามารถ (Skills & Arsenal)
+         แก้ไขรายการทักษะ เปอร์เซ็นต์พลัง และหมวดหมู่ได้ที่ส่วนนี้
+    ========================================================================== -->
+    <section id="skills" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+      <div class="max-w-6xl mx-auto">
+        <!-- หัวข้อส่วน -->
+        <div class="text-center mb-14 reveal">
+          <span class="font-tech text-xs tracking-[0.3em] text-doom-neon uppercase">02 // ARCANE &amp; TECH ARSENAL</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2 metallic-title">ทักษะและความสามารถ</h2>
+          <p class="text-slate-400 mt-3 max-w-2xl mx-auto text-sm sm:text-base">
+            คลังอาวุธทางเทคโนโลยีและศาสตร์แห่งการสร้างสรรค์ที่พร้อมขับเคลื่อนทุกโปรเจกต์สู่ความสมบูรณ์แบบ
+          </p>
+          <div class="w-24 h-1 mx-auto mt-4 bg-gradient-to-r from-transparent via-doom-neon to-transparent"></div>
+        </div>
+
+        <!-- กริดแสดงหมวดหมู่ทักษะ 3 หมวด -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+
+          <!-- หมวดหมู่ที่ 1: การพัฒนาเว็บไซต์และซอฟต์แวร์ -->
+          <div class="doom-card rounded-xl p-7 reveal">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-11 h-11 rounded-lg bg-doom-deep/50 border border-doom-neon/40 flex items-center justify-center text-doom-neon shadow-[0_0_15px_rgba(0,255,102,0.2)]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-slate-100">การพัฒนาซอฟต์แวร์</h3>
+                <span class="font-tech text-[11px] text-doom-emerald tracking-wider">CORE ENGINEERING</span>
+              </div>
+            </div>
+
+            <div class="space-y-5">
+              <!-- ทักษะ 1 -->
+              <div>
+                <div class="flex justify-between text-sm mb-1.5">
+                  <span class="text-slate-200 font-medium">HTML5 / CSS3 / Tailwind CSS</span>
+                  <span class="font-tech text-doom-neon">95%</span>
+                </div>
+                <div class="h-2.5 rounded-full energy-bar-track">
+                  <div class="h-full rounded-full energy-bar-fill" style="width: 95%;"></div>
+                </div>
+              </div>
+              <!-- ทักษะ 2 -->
+              <div>
+                <div class="flex justify-between text-sm mb-1.5">
+                  <span class="text-slate-200 font-medium">JavaScript / TypeScript</span>
+                  <span class="font-tech text-doom-neon">88%</span>
+                </div>
+                <div class="h-2.5 rounded-full energy-bar-track">
+                  <div class="h-full rounded-full energy-bar-fill" style="width: 88%;"></div>
+                </div>
+              </div>
+              <!-- ทักษะ 3 -->
+              <div>
+                <div class="flex justify-between text-sm mb-1.5">
+                  <span class="text-slate-200 font-medium">React / Next.js / Node.js</span>
+                  <span class="font-tech text-doom-neon">85%</span>
+                </div>
+                <div class="h-2.5 rounded-full energy-bar-track">
+                  <div class="h-full rounded-full energy-bar-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+              <!-- ทักษะ 4 -->
+              <div>
+                <div class="flex justify-between text-sm mb-1.5">
+                  <span class="text-slate-200 font-medium">Python &amp; ระบบอัตโนมัติ</span>
+                  <span class="font-tech text-doom-neon">82%</span>
+                </div>
+                <div class="h-2.5 rounded-full energy-bar-track">
+                  <div class="h-full rounded-full energy-bar-fill" style="width: 82%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- หมวดหมู่ที่ 2: การออกแบบ UX/UI และกลยุทธ์ -->
+          <div class="doom-card rounded-xl p-7 reveal" style="transition-delay: 100ms;">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-11 h-11 rounded-lg bg-doom-deep/50 border border-latveriaGold/40 flex items-center justify-center text-latveriaGold shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-slate-100">การออกแบบ &amp; สถาปัตยกรรม</h3>
+                <span class="font-tech text-[11px] text-latveriaGold tracking-wider">ARCANE DESIGN</span>
+              </div>
+            </div>
+
+            <div class="space-y-5">
+              <div>
+                <div class="flex justify-between text-sm mb-1.5">
+                  <span class="text-slate-200 font-medium">UI/UX &amp; Design System</span>
+                  <span class="font-tech text-doom-neon">90%</span>
+                </div>
+                <div class="h-2.5 rounded-full energy-bar-track">
+                  <div class="h-full rounded-full energy-bar-fill" style="width: 90%;"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-1.5">
+                  <span class="text-slate-200 font-medium">Responsive Web Design</span>
+                  <span class="font-tech text-doom-neon">94%</span>
+                </div>
+                <div class="h-2.5 rounded-full energy-bar-track">
+                  <div class="h-full rounded-full energy-bar-fill" style="width: 94%;"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-1.5">
+                  <span class="text-slate-200 font-medium">Database &amp; API Architecture</span>
+                  <span class="font-tech text-doom-neon">84%</span>
+                </div>
+                <div class="h-2.5 rounded-full energy-bar-track">
+                  <div class="h-full rounded-full energy-bar-fill" style="width: 84%;"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-1.5">
+                  <span class="text-slate-200 font-medium">การปรับแต่งประสิทธิภาพเว็บ</span>
+                  <span class="font-tech text-doom-neon">89%</span>
+                </div>
+                <div class="h-2.5 rounded-full energy-bar-track">
+                  <div class="h-full rounded-full energy-bar-fill" style="width: 89%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- หมวดหมู่ที่ 3: เครื่องมือและทักษะเฉพาะทาง (Tech Badges) -->
+          <div class="doom-card rounded-xl p-7 md:col-span-2 lg:col-span-1 reveal" style="transition-delay: 200ms;">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-11 h-11 rounded-lg bg-doom-deep/50 border border-titanium/40 flex items-center justify-center text-slate-100 shadow-[0_0_15px_rgba(148,163,184,0.2)]">
+                <svg class="w-6 h-6 text-doom-neon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-slate-100">เครื่องมือ &amp; เทคโนโลยี</h3>
+                <span class="font-tech text-[11px] text-titanium tracking-wider">TECH BADGES</span>
+              </div>
+            </div>
+
+            <p class="text-sm text-slate-400 mb-5">
+              ชุดเครื่องมือและแพลตฟอร์มที่ใช้ในการสร้าง ทดสอบ และบริหารจัดการโปรเจกต์
+            </p>
+
+            <!-- รายการ Tech Badges -->
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-3 py-1.5 rounded bg-void/90 border border-doom-neon/40 text-doom-neon text-xs font-tech tracking-wide hover:bg-doom-neon hover:text-void transition-all cursor-default">Git &amp; GitHub</span>
+              <span class="px-3 py-1.5 rounded bg-void/90 border border-titanium/30 text-slate-200 text-xs font-tech tracking-wide hover:border-doom-neon hover:text-doom-neon transition-all cursor-default">Docker</span>
+              <span class="px-3 py-1.5 rounded bg-void/90 border border-titanium/30 text-slate-200 text-xs font-tech tracking-wide hover:border-doom-neon hover:text-doom-neon transition-all cursor-default">Figma</span>
+              <span class="px-3 py-1.5 rounded bg-void/90 border border-latveriaGold/40 text-latveriaGold text-xs font-tech tracking-wide hover:bg-latveriaGold hover:text-void transition-all cursor-default">AI Integration</span>
+              <span class="px-3 py-1.5 rounded bg-void/90 border border-titanium/30 text-slate-200 text-xs font-tech tracking-wide hover:border-doom-neon hover:text-doom-neon transition-all cursor-default">PostgreSQL</span>
+              <span class="px-3 py-1.5 rounded bg-void/90 border border-titanium/30 text-slate-200 text-xs font-tech tracking-wide hover:border-doom-neon hover:text-doom-neon transition-all cursor-default">REST &amp; GraphQL</span>
+              <span class="px-3 py-1.5 rounded bg-void/90 border border-titanium/30 text-slate-200 text-xs font-tech tracking-wide hover:border-doom-neon hover:text-doom-neon transition-all cursor-default">Cloud Deploy</span>
+              <span class="px-3 py-1.5 rounded bg-void/90 border border-doom-emerald/40 text-doom-emerald text-xs font-tech tracking-wide hover:border-doom-neon hover:text-doom-neon transition-all cursor-default">VS Code</span>
+            </div>
+
+            <!-- จุดเด่นด้าน Soft Skills -->
+            <div class="mt-6 pt-5 border-t border-slate-800/80 space-y-2 text-sm text-slate-300">
+              <div class="flex items-center gap-2">
+                <span class="text-doom-neon">◆</span>
+                <span>การสื่อสารและทำงานร่วมกับทีมอย่างเป็นระบบ</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-latveriaGold">◆</span>
+                <span>การบริหารเวลาและความรับผิดชอบสูง</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ส่วนที่ 5: ผลงานเด่น (Projects / Showcase)
+         แก้ไขรายละเอียดผลงาน ลิงก์ หรือเพิ่มการ์ดผลงานได้ที่ส่วนนี้
+    ========================================================================== -->
+    <section id="projects" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+      <div class="max-w-6xl mx-auto">
+        <!-- หัวข้อส่วน -->
+        <div class="text-center mb-14 reveal">
+          <span class="font-tech text-xs tracking-[0.3em] text-doom-neon uppercase">03 // PROJECT VAULT</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2 metallic-title">ผลงานเด่น</h2>
+          <p class="text-slate-400 mt-3 max-w-2xl mx-auto text-sm sm:text-base">
+            คัดสรรผลงานที่สะท้อนถึงความสามารถด้านการออกแบบสถาปัตยกรรมระบบและการพัฒนาซอฟต์แวร์
+          </p>
+          <div class="w-24 h-1 mx-auto mt-4 bg-gradient-to-r from-transparent via-doom-neon to-transparent"></div>
+        </div>
+
+        <!-- กริดแสดงผลงาน 4 ชิ้น -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+          <!-- ผลงานที่ 1 -->
+          <article class="doom-card rounded-xl flex flex-col justify-between reveal group">
+            <!-- พื้นที่ภาพตัวอย่างโปรเจกต์ -->
+            <div class="relative h-52 bg-obsidian overflow-hidden border-b border-slate-800">
+              <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,_rgba(0,255,102,0.22),_transparent_65%)]"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                <span class="font-tech text-xs tracking-[0.25em] text-doom-neon/80 mb-2">PROJECT // 01</span>
+                <svg class="w-14 h-14 text-titanium/80 group-hover:text-doom-neon group-hover:scale-110 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                <span class="text-xs text-slate-500 mt-2">เปลี่ยนเป็นภาพหน้าจอผลงานของคุณได้</span>
+              </div>
+              <span class="absolute top-4 right-4 px-3 py-1 rounded text-[11px] font-tech bg-void/85 border border-doom-neon/40 text-doom-neon">
+                WEB PLATFORM
+              </span>
+            </div>
+
+            <!-- รายละเอียดโปรเจกต์ -->
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <h3 class="font-display font-bold text-xl text-slate-100 group-hover:text-doom-neon transition-colors">
+                  ระบบแดชบอร์ดบริหารจัดการข้อมูลอัจฉริยะ
+                </h3>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 leading-relaxed">
+                  แพลตฟอร์มแสดงผลข้อมูลแบบเรียลไทม์ พร้อมระบบวิเคราะห์สถิติ การจัดการสิทธิ์ผู้ใช้งาน
+                  และหน้าจอควบคุมสไตล์ High-Tech ที่ตอบสนองรวดเร็วในทุกอุปกรณ์
+                </p>
+              </div>
+
+              <div>
+                <div class="flex flex-wrap gap-2 mb-5">
+                  <span class="text-xs px-2.5 py-1 rounded bg-doom-deep/35 text-doom-emerald border border-doom-emerald/30 font-tech">React</span>
+                  <span class="text-xs px-2.5 py-1 rounded bg-slate-900 text-titanium border border-slate-700 font-tech">TypeScript</span>
+                  <span class="text-xs px-2.5 py-1 rounded bg-slate-900 text-titanium border border-slate-700 font-tech">Tailwind CSS</span>
+                </div>
+                <div class="flex items-center gap-4 pt-4 border-t border-slate-800/80">
+                  <a href="#contact" class="text-sm font-display font-semibold text-doom-neon hover:underline inline-flex items-center gap-1.5">
+                    <span>ดูรายละเอียดเพิ่มเติม</span>
+                    <span>→</span>
+                  </a>
+                  <a href="#contact" class="text-sm font-display text-slate-400 hover:text-latveriaGold transition-colors">
+                    ซอร์สโค้ด
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ผลงานที่ 2 -->
+          <article class="doom-card rounded-xl flex flex-col justify-between reveal group" style="transition-delay: 100ms;">
+            <div class="relative h-52 bg-obsidian overflow-hidden border-b border-slate-800">
+              <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_30%,_rgba(212,175,55,0.2),_transparent_65%)]"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                <span class="font-tech text-xs tracking-[0.25em] text-latveriaGold/80 mb-2">PROJECT // 02</span>
+                <svg class="w-14 h-14 text-titanium/80 group-hover:text-doom-neon group-hover:scale-110 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+                <span class="text-xs text-slate-500 mt-2">เปลี่ยนเป็นภาพหน้าจอผลงานของคุณได้</span>
+              </div>
+              <span class="absolute top-4 right-4 px-3 py-1 rounded text-[11px] font-tech bg-void/85 border border-latveriaGold/40 text-latveriaGold">
+                AI &amp; AUTOMATION
+              </span>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <h3 class="font-display font-bold text-xl text-slate-100 group-hover:text-doom-neon transition-colors">
+                  ผู้ช่วยอัตโนมัติและระบบประมวลผลเอกสาร AI
+                </h3>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 leading-relaxed">
+                  ระบบช่วยสรุปข้อมูล วิเคราะห์ข้อความ และทำงานอัตโนมัติเชื่อมโยงกับ API ภายนอก
+                  ช่วยลดระยะเวลาการทำงานซ้ำซ้อนและเพิ่มความแม่นยำในการตัดสินใจ
+                </p>
+              </div>
+
+              <div>
+                <div class="flex flex-wrap gap-2 mb-5">
+                  <span class="text-xs px-2.5 py-1 rounded bg-doom-deep/35 text-doom-emerald border border-doom-emerald/30 font-tech">Python</span>
+                  <span class="text-xs px-2.5 py-1 rounded bg-slate-900 text-titanium border border-slate-700 font-tech">FastAPI</span>
+                  <span class="text-xs px-2.5 py-1 rounded bg-slate-900 text-titanium border border-slate-700 font-tech">LLM API</span>
+                </div>
+                <div class="flex items-center gap-4 pt-4 border-t border-slate-800/80">
+                  <a href="#contact" class="text-sm font-display font-semibold text-doom-neon hover:underline inline-flex items-center gap-1.5">
+                    <span>ดูรายละเอียดเพิ่มเติม</span>
+                    <span>→</span>
+                  </a>
+                  <a href="#contact" class="text-sm font-display text-slate-400 hover:text-latveriaGold transition-colors">
+                    ซอร์สโค้ด
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ผลงานที่ 3 -->
+          <article class="doom-card rounded-xl flex flex-col justify-between reveal group">
+            <div class="relative h-52 bg-obsidian overflow-hidden border-b border-slate-800">
+              <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_70%,_rgba(16,185,129,0.22),_transparent_65%)]"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                <span class="font-tech text-xs tracking-[0.25em] text-doom-emerald/90 mb-2">PROJECT // 03</span>
+                <svg class="w-14 h-14 text-titanium/80 group-hover:text-doom-neon group-hover:scale-110 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+                <span class="text-xs text-slate-500 mt-2">เปลี่ยนเป็นภาพหน้าจอผลงานของคุณได้</span>
+              </div>
+              <span class="absolute top-4 right-4 px-3 py-1 rounded text-[11px] font-tech bg-void/85 border border-doom-neon/40 text-doom-neon">
+                SYSTEM SECURITY
+              </span>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <h3 class="font-display font-bold text-xl text-slate-100 group-hover:text-doom-neon transition-colors">
+                  ระบบยืนยันตัวตนและจัดการสิทธิ์องค์กร
+                </h3>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 leading-relaxed">
+                  โครงสร้าง Backend ที่ออกแบบเพื่อความปลอดภัยสูงสุด รองรับการเข้ารหัส Token
+                  การบันทึกประวัติการใช้งาน (Audit Log) และการควบคุมการเข้าถึงระดับบทบาท
+                </p>
+              </div>
+
+              <div>
+                <div class="flex flex-wrap gap-2 mb-5">
+                  <span class="text-xs px-2.5 py-1 rounded bg-doom-deep/35 text-doom-emerald border border-doom-emerald/30 font-tech">Node.js</span>
+                  <span class="text-xs px-2.5 py-1 rounded bg-slate-900 text-titanium border border-slate-700 font-tech">PostgreSQL</span>
+                  <span class="text-xs px-2.5 py-1 rounded bg-slate-900 text-titanium border border-slate-700 font-tech">Docker</span>
+                </div>
+                <div class="flex items-center gap-4 pt-4 border-t border-slate-800/80">
+                  <a href="#contact" class="text-sm font-display font-semibold text-doom-neon hover:underline inline-flex items-center gap-1.5">
+                    <span>ดูรายละเอียดเพิ่มเติม</span>
+                    <span>→</span>
+                  </a>
+                  <a href="#contact" class="text-sm font-display text-slate-400 hover:text-latveriaGold transition-colors">
+                    ซอร์สโค้ด
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ผลงานที่ 4 -->
+          <article class="doom-card rounded-xl flex flex-col justify-between reveal group" style="transition-delay: 100ms;">
+            <div class="relative h-52 bg-obsidian overflow-hidden border-b border-slate-800">
+              <div class="absolute inset-0 bg-[radial-gradient(circle_at_25%_75%,_rgba(0,255,102,0.18),_transparent_65%)]"></div>
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                <span class="font-tech text-xs tracking-[0.25em] text-titanium mb-2">PROJECT // 04</span>
+                <svg class="w-14 h-14 text-titanium/80 group-hover:text-doom-neon group-hover:scale-110 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+                </svg>
+                <span class="text-xs text-slate-500 mt-2">เปลี่ยนเป็นภาพหน้าจอผลงานของคุณได้</span>
+              </div>
+              <span class="absolute top-4 right-4 px-3 py-1 rounded text-[11px] font-tech bg-void/85 border border-titanium/40 text-slate-200">
+                UI / UX SHOWCASE
+              </span>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <h3 class="font-display font-bold text-xl text-slate-100 group-hover:text-doom-neon transition-colors">
+                  ชุดออกแบบอินเทอร์เฟซและหน้าเว็บพอร์ตโฟลิโอ
+                </h3>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 leading-relaxed">
+                  การออกแบบหน้าเว็บไซต์ระดับพรีเมียมที่เน้นการเล่าเรื่องด้วยภาพ แสงเงา
+                  และแอนิเมชันที่ลื่นไหล เพื่อสร้างภาพลักษณ์ที่น่าจดจำและแตกต่าง
+                </p>
+              </div>
+
+              <div>
+                <div class="flex flex-wrap gap-2 mb-5">
+                  <span class="text-xs px-2.5 py-1 rounded bg-doom-deep/35 text-doom-emerald border border-doom-emerald/30 font-tech">Figma</span>
+                  <span class="text-xs px-2.5 py-1 rounded bg-slate-900 text-titanium border border-slate-700 font-tech">HTML / CSS</span>
+                  <span class="text-xs px-2.5 py-1 rounded bg-slate-900 text-titanium border border-slate-700 font-tech">Canvas VFX</span>
+                </div>
+                <div class="flex items-center gap-4 pt-4 border-t border-slate-800/80">
+                  <a href="#contact" class="text-sm font-display font-semibold text-doom-neon hover:underline inline-flex items-center gap-1.5">
+                    <span>ดูรายละเอียดเพิ่มเติม</span>
+                    <span>→</span>
+                  </a>
+                  <a href="#contact" class="text-sm font-display text-slate-400 hover:text-latveriaGold transition-colors">
+                    ซอร์สโค้ด
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ส่วนที่ 6: ช่องทางติดต่อ (Contact Section)
+         แก้ไขอีเมล เบอร์โทร และลิงก์โซเชียลมีเดียของคุณได้ที่ส่วนนี้
+    ========================================================================== -->
+    <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+      <div class="max-w-5xl mx-auto">
+        <div class="doom-card corner-brackets rounded-2xl p-8 sm:p-12 text-center reveal">
+          <span class="font-tech text-xs tracking-[0.3em] text-doom-neon uppercase">04 // DIPLOMATIC CHANNEL</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3 metallic-title">
+            ติดต่อร่วมงานกับผม
+          </h2>
+          <p class="text-slate-300 mt-4 max-w-2xl mx-auto text-base sm:text-lg">
+            พร้อมเปิดรับโอกาสในการร่วมงาน โปรเจกต์ท้าทาย หรือการแลกเปลี่ยนมุมมองทางเทคโนโลยี
+            สามารถติดต่อ <span class="text-doom-neon font-semibold">นายธนวิชญ์ สร้อยกล่อม</span> ได้ผ่านช่องทางด้านล่างนี้
+          </p>
+
+          <!-- กริดปุ่มช่องทางติดต่อ -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+
+            <!-- ช่องทาง 1: อีเมล (พร้อมปุ่มคัดลอกหรือเปิดแอปอีเมล) -->
+            <!-- [แก้ไขได้] เปลี่ยนอีเมลใน href และข้อความด้านล่าง -->
+            <a href="mailto:thanawit.contact@example.com" class="btn-doom-secondary p-5 rounded-xl flex flex-col items-center justify-center gap-2.5 group">
+              <div class="w-11 h-11 rounded-full bg-doom-deep/40 border border-doom-neon/40 flex items-center justify-center text-doom-neon group-hover:scale-110 transition-transform">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <span class="font-display font-bold text-slate-100">อีเมล (Email)</span>
+              <span class="text-xs text-slate-400 break-all">thanawit.contact@example.com</span>
+            </a>
+
+            <!-- ช่องทาง 2: GitHub -->
+            <!-- [แก้ไขได้] ใส่ลิงก์ GitHub ของคุณ -->
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-doom-secondary p-5 rounded-xl flex flex-col items-center justify-center gap-2.5 group">
+              <div class="w-11 h-11 rounded-full bg-slate-900 border border-titanium/40 flex items-center justify-center text-slate-200 group-hover:text-doom-neon group-hover:scale-110 transition-transform">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+              </div>
+              <span class="font-display font-bold text-slate-100">GitHub</span>
+              <span class="text-xs text-slate-400">คลังโค้ดและโปรเจกต์</span>
+            </a>
+
+            <!-- ช่องทาง 3: LinkedIn -->
+            <!-- [แก้ไขได้] ใส่ลิงก์ LinkedIn ของคุณ -->
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn-doom-secondary p-5 rounded-xl flex flex-col items-center justify-center gap-2.5 group">
+              <div class="w-11 h-11 rounded-full bg-slate-900 border border-titanium/40 flex items-center justify-center text-slate-200 group-hover:text-doom-neon group-hover:scale-110 transition-transform">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </div>
+              <span class="font-display font-bold text-slate-100">LinkedIn</span>
+              <span class="text-xs text-slate-400">เครือข่ายการทำงาน</span>
+            </a>
+
+            <!-- ช่องทาง 4: Facebook / Line / โทรศัพท์ -->
+            <!-- [แก้ไขได้] เปลี่ยนเป็นลิงก์ Facebook, Line หรือเบอร์โทรศัพท์ -->
+            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="btn-doom-secondary p-5 rounded-xl flex flex-col items-center justify-center gap-2.5 group">
+              <div class="w-11 h-11 rounded-full bg-slate-900 border border-latveriaGold/40 flex items-center justify-center text-latveriaGold group-hover:text-doom-neon group-hover:scale-110 transition-transform">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+              </div>
+              <span class="font-display font-bold text-slate-100">โซเชียล / แชท</span>
+              <span class="text-xs text-slate-400">Facebook / Line ID</span>
+            </a>
+
+          </div>
+
+          <!-- ปุ่มคัดลอกอีเมลด่วน -->
+          <div class="mt-8">
+            <button id="copy-email-btn" data-email="thanawit.contact@example.com" class="btn-doom-primary px-7 py-3 rounded-md font-display text-sm tracking-wide inline-flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span id="copy-email-text">คัดลอกที่อยู่อีเมล</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       ส่วนท้ายเว็บไซต์ (Footer)
+  ========================================================================== -->
+  <footer class="relative z-10 border-t border-doom-neon/25 bg-void/90 py-8 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-400">
+      <div class="flex items-center gap-3">
+        <span class="font-monarch font-bold text-latveriaGold tracking-widest">TS</span>
+        <span class="text-slate-600">|</span>
+        <span>&copy; 2026 <strong class="text-slate-200 font-display">นายธนวิชญ์ สร้อยกล่อม</strong> สงวนลิขสิทธิ์</span>
+      </div>
+      <div class="font-tech text-xs tracking-[0.18em] text-doom-emerald uppercase">
+        FORGED IN ARCANE-TECH • LATVERIAN AESTHETIC
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       JavaScript: อนุภาคพลังงาน (Canvas Sparks), เมนูมือถือ, Scroll Reveal และคัดลอกอีเมล
+  ========================================================================== -->
+  <script>
+    // 1. ระบบเมนูมือถือ (Mobile Navigation Toggle)
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+    function toggleMobileMenu() {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', !isHidden);
+      iconOpen.classList.toggle('hidden', isHidden);
+      iconClose.classList.toggle('hidden', !isHidden);
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    mobileLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
+      });
+    });
+
+    // 2. แอนิเมชันเปิดเผยการ์ดเมื่อเลื่อนหน้าจอ (Intersection Observer)
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealElements.forEach((el) => revealObserver.observe(el));
+
+    // 3. ปุ่มคัดลอกอีเมลอย่างรวดเร็ว
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copyText = document.getElementById('copy-email-text');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const email = copyBtn.getAttribute('data-email');
+        try {
+          await navigator.clipboard.writeText(email);
+          copyText.textContent = 'คัดลอกอีเมลเรียบร้อยแล้ว!';
+          setTimeout(() => {
+            copyText.textContent = 'คัดลอกที่อยู่อีเมล';
+          }, 2500);
+        } catch {
+          copyText.textContent = email;
+        }
+      });
+    }
+
+    // 4. ระบบอนุภาคพลังงานเวทมนตร์สีเขียวและทอง (Arcane Energy Sparks Canvas)
+    (function initParticles() {
+      const canvas = document.getElementById('arcane-particles');
+      const ctx = canvas.getContext('2d');
+      let width, height, particles;
+
+      const PARTICLE_COUNT = window.innerWidth < 768 ? 32 : 60;
+      const COLORS = ['rgba(0, 255, 102, 0.75)', 'rgba(16, 185, 129, 0.6)', 'rgba(212, 175, 55, 0.5)'];
+
+      function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      }
+
+      function createParticle() {
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: -Math.random() * 0.55 - 0.15,
+          size: Math.random() * 2.2 + 0.8,
+          color: COLORS[Math.floor(Math.random() * COLORS.length)],
+          alpha: Math.random() * 0.65 + 0.25,
+        };
+      }
+
+      function setup() {
+        resize();
+        particles = Array.from({ length: PARTICLE_COUNT }, createParticle);
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+
+          if (p.y < -10) {
+            p.y = height + 10;
+            p.x = Math.random() * width;
+          }
+          if (p.x < -10) p.x = width + 10;
+          if (p.x > width + 10) p.x = -10;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.shadowBlur = 10;
+          ctx.shadowColor = p.color;
+          ctx.fill();
+        }
+        ctx.shadowBlur = 0;
+        requestAnimationFrame(animate);
+      }
+
+      window.addEventListener('resize', resize);
+      setup();
+      animate();
+    })();
+  </script>
+</body>
+</html>
